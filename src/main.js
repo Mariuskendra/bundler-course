@@ -4,3 +4,4 @@ console.log(productdata);
 
 const imageElement = document.querySelector('#dog-image');
 imageElement.src = prodictdata.image;
+meow
